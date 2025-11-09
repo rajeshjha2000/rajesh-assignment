@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  @apply font-body text-slate-800 antialiased;
+  background-color: #fef3eb;
+  position: relative;
+  min-height: 100%;
+}
+
+#root {
+  min-height: 100%;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background-image: url("/assets/Background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transform: scale(1.02);
+}
+
+@keyframes logo-sway {
+  0%,
+  100% {
+    transform: translateX(-6px);
+  }
+  50% {
+    transform: translateX(6px);
+  }
+}
+
+.animate-logo-sway {
+  animation: logo-sway 3.5s ease-in-out infinite;
+}
+
+body:has(#about-us-page),
+body:has(#service-page) {
+  overflow: hidden;
+  scrollbar-width: none;
+}
+
+@media (max-width: 1023px) {
+  body:has(#about-us-page),
+  body:has(#service-page) {
+    overflow: auto;
+  }
+}
+
+body:has(#about-us-page)::-webkit-scrollbar,
+body:has(#service-page)::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 1023px) {
+  body:has(#about-us-page)::-webkit-scrollbar,
+  body:has(#service-page)::-webkit-scrollbar {
+    display: block;
+  }
+}

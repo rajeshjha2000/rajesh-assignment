@@ -1,0 +1,41 @@
+{
+  "info": {
+    "name": "EZ Labs - Contact Us API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_postman_id": "e5f21b6a-4d79-4aa3-a2c5-8a9d5b529b1b"
+  },
+  "item": [
+    {
+      "name": "Create Contact",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "https://vernanbackend.ezlab.in/api/contact-us/",
+          "protocol": "https",
+          "host": [
+            "vernanbackend",
+            "ezlab",
+            "in"
+          ],
+          "path": [
+            "api",
+            "contact-us",
+            ""
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Amit\",\n  \"email\": \"hsatyamrav@gmail.com\",\n  \"phone\": \"908765498\",\n  \"message\": \"Hello from Postman\"\n}"
+        }
+      }
+    }
+  ]
+}
+
+
